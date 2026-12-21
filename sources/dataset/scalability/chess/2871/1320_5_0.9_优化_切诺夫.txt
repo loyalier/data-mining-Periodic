@@ -1,0 +1,102 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 5 10 10 5 1 )
+execution time: 13 s
+memory used: 7.1875MB
+minSup: 1320
+maxPer: 5
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {40}
+PFP: 0.993		count: 2849
+
+Items: {52}
+PFP: 1		count: 2864
+
+Items: {56}
+PFP: 0.95		count: 2788
+
+Items: {58}
+PFP: 1		count: 2871
+
+Items: {60}
+PFP: 1		count: 2867
+
+Items: {40, 52}
+PFP: 0.993		count: 2842
+
+Items: {40, 56}
+PFP: 0.943		count: 2766
+
+Items: {40, 58}
+PFP: 0.993		count: 2849
+
+Items: {40, 60}
+PFP: 0.993		count: 2845
+
+Items: {52, 56}
+PFP: 0.95		count: 2784
+
+Items: {52, 58}
+PFP: 1		count: 2864
+
+Items: {52, 60}
+PFP: 1		count: 2860
+
+Items: {56, 58}
+PFP: 0.95		count: 2788
+
+Items: {56, 60}
+PFP: 0.939		count: 2784
+
+Items: {58, 60}
+PFP: 1		count: 2867
+
+Items: {40, 52, 56}
+PFP: 0.923		count: 2762
+
+Items: {40, 52, 58}
+PFP: 0.993		count: 2842
+
+Items: {40, 52, 60}
+PFP: 0.993		count: 2838
+
+Items: {40, 56, 58}
+PFP: 0.943		count: 2766
+
+Items: {40, 56, 60}
+PFP: 0.932		count: 2762
+
+Items: {40, 58, 60}
+PFP: 0.993		count: 2845
+
+Items: {52, 56, 58}
+PFP: 0.95		count: 2784
+
+Items: {52, 56, 60}
+PFP: 0.939		count: 2780
+
+Items: {52, 58, 60}
+PFP: 1		count: 2860
+
+Items: {56, 58, 60}
+PFP: 0.939		count: 2784
+
+Items: {40, 52, 56, 58}
+PFP: 0.923		count: 2762
+
+Items: {40, 52, 56, 60}
+PFP: 0.912		count: 2758
+
+Items: {40, 52, 58, 60}
+PFP: 0.993		count: 2838
+
+Items: {40, 56, 58, 60}
+PFP: 0.932		count: 2762
+
+Items: {52, 56, 58, 60}
+PFP: 0.939		count: 2780
+
+Items: {40, 52, 56, 58, 60}
+PFP: 0.912		count: 2758
+

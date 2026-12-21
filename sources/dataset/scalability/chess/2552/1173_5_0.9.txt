@@ -1,0 +1,198 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 6 15 20 15 6 1 )
+execution time: 70 s
+memory used: 7.14062MB
+minSup: 1173
+maxPer: 5
+chernoff check: no
+----------------------------------------------------------
+
+Items: {29}
+PFP: 1		count: 2552
+
+Items: {40}
+PFP: 0.993		count: 2534
+
+Items: {52}
+PFP: 1		count: 2549
+
+Items: {56}
+PFP: 0.999		count: 2496
+
+Items: {58}
+PFP: 1		count: 2552
+
+Items: {60}
+PFP: 1		count: 2552
+
+Items: {29, 40}
+PFP: 0.993		count: 2534
+
+Items: {29, 52}
+PFP: 1		count: 2549
+
+Items: {29, 56}
+PFP: 0.999		count: 2496
+
+Items: {29, 58}
+PFP: 1		count: 2552
+
+Items: {29, 60}
+PFP: 1		count: 2552
+
+Items: {40, 52}
+PFP: 0.993		count: 2531
+
+Items: {40, 56}
+PFP: 0.992		count: 2478
+
+Items: {40, 58}
+PFP: 0.993		count: 2534
+
+Items: {40, 60}
+PFP: 0.993		count: 2534
+
+Items: {52, 56}
+PFP: 0.999		count: 2494
+
+Items: {52, 58}
+PFP: 1		count: 2549
+
+Items: {52, 60}
+PFP: 1		count: 2549
+
+Items: {56, 58}
+PFP: 0.999		count: 2496
+
+Items: {56, 60}
+PFP: 0.999		count: 2496
+
+Items: {58, 60}
+PFP: 1		count: 2552
+
+Items: {29, 40, 52}
+PFP: 0.993		count: 2531
+
+Items: {29, 40, 56}
+PFP: 0.992		count: 2478
+
+Items: {29, 40, 58}
+PFP: 0.993		count: 2534
+
+Items: {29, 40, 60}
+PFP: 0.993		count: 2534
+
+Items: {29, 52, 56}
+PFP: 0.999		count: 2494
+
+Items: {29, 52, 58}
+PFP: 1		count: 2549
+
+Items: {29, 52, 60}
+PFP: 1		count: 2549
+
+Items: {29, 56, 58}
+PFP: 0.999		count: 2496
+
+Items: {29, 56, 60}
+PFP: 0.999		count: 2496
+
+Items: {29, 58, 60}
+PFP: 1		count: 2552
+
+Items: {40, 52, 56}
+PFP: 0.992		count: 2476
+
+Items: {40, 52, 58}
+PFP: 0.993		count: 2531
+
+Items: {40, 52, 60}
+PFP: 0.993		count: 2531
+
+Items: {40, 56, 58}
+PFP: 0.992		count: 2478
+
+Items: {40, 56, 60}
+PFP: 0.992		count: 2478
+
+Items: {40, 58, 60}
+PFP: 0.993		count: 2534
+
+Items: {52, 56, 58}
+PFP: 0.999		count: 2494
+
+Items: {52, 56, 60}
+PFP: 0.999		count: 2494
+
+Items: {52, 58, 60}
+PFP: 1		count: 2549
+
+Items: {56, 58, 60}
+PFP: 0.999		count: 2496
+
+Items: {29, 40, 52, 56}
+PFP: 0.992		count: 2476
+
+Items: {29, 40, 52, 58}
+PFP: 0.993		count: 2531
+
+Items: {29, 40, 52, 60}
+PFP: 0.993		count: 2531
+
+Items: {29, 40, 56, 58}
+PFP: 0.992		count: 2478
+
+Items: {29, 40, 56, 60}
+PFP: 0.992		count: 2478
+
+Items: {29, 40, 58, 60}
+PFP: 0.993		count: 2534
+
+Items: {29, 52, 56, 58}
+PFP: 0.999		count: 2494
+
+Items: {29, 52, 56, 60}
+PFP: 0.999		count: 2494
+
+Items: {29, 52, 58, 60}
+PFP: 1		count: 2549
+
+Items: {29, 56, 58, 60}
+PFP: 0.999		count: 2496
+
+Items: {40, 52, 56, 58}
+PFP: 0.992		count: 2476
+
+Items: {40, 52, 56, 60}
+PFP: 0.992		count: 2476
+
+Items: {40, 52, 58, 60}
+PFP: 0.993		count: 2531
+
+Items: {40, 56, 58, 60}
+PFP: 0.992		count: 2478
+
+Items: {52, 56, 58, 60}
+PFP: 0.999		count: 2494
+
+Items: {29, 40, 52, 56, 58}
+PFP: 0.992		count: 2476
+
+Items: {29, 40, 52, 56, 60}
+PFP: 0.992		count: 2476
+
+Items: {29, 40, 52, 58, 60}
+PFP: 0.993		count: 2531
+
+Items: {29, 40, 56, 58, 60}
+PFP: 0.992		count: 2478
+
+Items: {29, 52, 56, 58, 60}
+PFP: 0.999		count: 2494
+
+Items: {40, 52, 56, 58, 60}
+PFP: 0.992		count: 2476
+
+Items: {29, 40, 52, 56, 58, 60}
+PFP: 0.992		count: 2476
+
