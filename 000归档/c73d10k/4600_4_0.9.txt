@@ -1,0 +1,53 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 4 6 4 1 )
+execution time: 108 s
+minSup: 4600
+maxPer: 4
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {21}
+PFP: 1		count: 10000
+
+Items: {157}
+PFP: 1		count: 10000
+
+Items: {639}
+PFP: 1		count: 9999
+
+Items: {1786}
+PFP: 0.999		count: 9835
+
+Items: {21, 157}
+PFP: 1		count: 10000
+
+Items: {21, 639}
+PFP: 1		count: 9999
+
+Items: {21, 1786}
+PFP: 0.999		count: 9835
+
+Items: {157, 639}
+PFP: 1		count: 9999
+
+Items: {157, 1786}
+PFP: 0.999		count: 9835
+
+Items: {639, 1786}
+PFP: 0.999		count: 9834
+
+Items: {21, 157, 639}
+PFP: 1		count: 9999
+
+Items: {21, 157, 1786}
+PFP: 0.999		count: 9835
+
+Items: {21, 639, 1786}
+PFP: 0.999		count: 9834
+
+Items: {157, 639, 1786}
+PFP: 0.999		count: 9834
+
+Items: {21, 157, 639, 1786}
+PFP: 0.999		count: 9834
+

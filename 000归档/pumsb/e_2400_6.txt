@@ -1,0 +1,280 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 10 32 34 13 2 )
+execution time: 0 s
+minSup: 2400
+maxPer: 6
+----------------------------------------------------------
+
+Items: {171}
+PFP: 0		count: 4966
+
+Items: {181}
+PFP: 0		count: 4934
+
+Items: {185}
+PFP: 0		count: 4934
+
+Items: {4429}
+PFP: 0		count: 4919
+
+Items: {4433}
+PFP: 0		count: 4875
+
+Items: {4435}
+PFP: 0		count: 4880
+
+Items: {4439}
+PFP: 0		count: 4984
+
+Items: {4941}
+PFP: 0		count: 4851
+
+Items: {7063}
+PFP: 0		count: 4930
+
+Items: {7093}
+PFP: 0		count: 4842
+
+Items: {171, 181}
+PFP: 0		count: 4906
+
+Items: {171, 185}
+PFP: 0		count: 4906
+
+Items: {171, 4429}
+PFP: 0		count: 4885
+
+Items: {171, 4433}
+PFP: 0		count: 4841
+
+Items: {171, 4435}
+PFP: 0		count: 4847
+
+Items: {171, 4439}
+PFP: 0		count: 4950
+
+Items: {171, 4941}
+PFP: 0		count: 4818
+
+Items: {171, 7063}
+PFP: 0		count: 4896
+
+Items: {171, 7093}
+PFP: 0		count: 4810
+
+Items: {181, 185}
+PFP: 0		count: 4934
+
+Items: {181, 4429}
+PFP: 0		count: 4853
+
+Items: {181, 4433}
+PFP: 0		count: 4809
+
+Items: {181, 4435}
+PFP: 0		count: 4816
+
+Items: {181, 4439}
+PFP: 0		count: 4918
+
+Items: {181, 4941}
+PFP: 0		count: 4788
+
+Items: {181, 7063}
+PFP: 0		count: 4864
+
+Items: {185, 4429}
+PFP: 0		count: 4853
+
+Items: {185, 4433}
+PFP: 0		count: 4809
+
+Items: {185, 4435}
+PFP: 0		count: 4816
+
+Items: {185, 4439}
+PFP: 0		count: 4918
+
+Items: {185, 4941}
+PFP: 0		count: 4788
+
+Items: {185, 7063}
+PFP: 0		count: 4864
+
+Items: {4429, 4433}
+PFP: 0		count: 4808
+
+Items: {4429, 4439}
+PFP: 0		count: 4903
+
+Items: {4429, 7063}
+PFP: 0		count: 4852
+
+Items: {4433, 4439}
+PFP: 0		count: 4863
+
+Items: {4433, 7063}
+PFP: 0		count: 4810
+
+Items: {4435, 4439}
+PFP: 0		count: 4869
+
+Items: {4435, 7063}
+PFP: 0		count: 4816
+
+Items: {4439, 4941}
+PFP: 0		count: 4835
+
+Items: {4439, 7063}
+PFP: 0		count: 4915
+
+Items: {4439, 7093}
+PFP: 0		count: 4826
+
+Items: {171, 181, 185}
+PFP: 0		count: 4906
+
+Items: {171, 181, 4429}
+PFP: 0		count: 4825
+
+Items: {171, 181, 4433}
+PFP: 0		count: 4781
+
+Items: {171, 181, 4439}
+PFP: 0		count: 4890
+
+Items: {171, 181, 7063}
+PFP: 0		count: 4836
+
+Items: {171, 185, 4429}
+PFP: 0		count: 4825
+
+Items: {171, 185, 4433}
+PFP: 0		count: 4781
+
+Items: {171, 185, 4439}
+PFP: 0		count: 4890
+
+Items: {171, 185, 7063}
+PFP: 0		count: 4836
+
+Items: {171, 4429, 4439}
+PFP: 0		count: 4869
+
+Items: {171, 4429, 7063}
+PFP: 0		count: 4818
+
+Items: {171, 4433, 4439}
+PFP: 0		count: 4829
+
+Items: {171, 4435, 4439}
+PFP: 0		count: 4836
+
+Items: {171, 4439, 4941}
+PFP: 0		count: 4802
+
+Items: {171, 4439, 7063}
+PFP: 0		count: 4881
+
+Items: {171, 4439, 7093}
+PFP: 0		count: 4794
+
+Items: {181, 185, 4429}
+PFP: 0		count: 4853
+
+Items: {181, 185, 4433}
+PFP: 0		count: 4809
+
+Items: {181, 185, 4435}
+PFP: 0		count: 4816
+
+Items: {181, 185, 4439}
+PFP: 0		count: 4918
+
+Items: {181, 185, 4941}
+PFP: 0		count: 4788
+
+Items: {181, 185, 7063}
+PFP: 0		count: 4864
+
+Items: {181, 4429, 4439}
+PFP: 0		count: 4837
+
+Items: {181, 4433, 4439}
+PFP: 0		count: 4797
+
+Items: {181, 4435, 4439}
+PFP: 0		count: 4805
+
+Items: {181, 4439, 7063}
+PFP: 0		count: 4849
+
+Items: {185, 4429, 4439}
+PFP: 0		count: 4837
+
+Items: {185, 4433, 4439}
+PFP: 0		count: 4797
+
+Items: {185, 4435, 4439}
+PFP: 0		count: 4805
+
+Items: {185, 4439, 7063}
+PFP: 0		count: 4849
+
+Items: {4429, 4433, 4439}
+PFP: 0		count: 4796
+
+Items: {4429, 4439, 7063}
+PFP: 0		count: 4837
+
+Items: {4433, 4439, 7063}
+PFP: 0		count: 4798
+
+Items: {4435, 4439, 7063}
+PFP: 0		count: 4805
+
+Items: {171, 181, 185, 4429}
+PFP: 0		count: 4825
+
+Items: {171, 181, 185, 4433}
+PFP: 0		count: 4781
+
+Items: {171, 181, 185, 4439}
+PFP: 0		count: 4890
+
+Items: {171, 181, 185, 7063}
+PFP: 0		count: 4836
+
+Items: {171, 181, 4429, 4439}
+PFP: 0		count: 4809
+
+Items: {171, 181, 4439, 7063}
+PFP: 0		count: 4821
+
+Items: {171, 185, 4429, 4439}
+PFP: 0		count: 4809
+
+Items: {171, 185, 4439, 7063}
+PFP: 0		count: 4821
+
+Items: {171, 4429, 4439, 7063}
+PFP: 0		count: 4803
+
+Items: {181, 185, 4429, 4439}
+PFP: 0		count: 4837
+
+Items: {181, 185, 4433, 4439}
+PFP: 0		count: 4797
+
+Items: {181, 185, 4435, 4439}
+PFP: 0		count: 4805
+
+Items: {181, 185, 4439, 7063}
+PFP: 0		count: 4849
+
+Items: {171, 181, 185, 4429, 4439}
+PFP: 0		count: 4809
+
+Items: {171, 181, 185, 4439, 7063}
+PFP: 0		count: 4821
+

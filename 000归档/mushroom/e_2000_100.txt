@@ -1,0 +1,28 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 3 3 1 )
+execution time: 0 s
+minSup: 2000
+maxPer: 100
+----------------------------------------------------------
+
+Items: {36}
+PFP: 0		count: 8200
+
+Items: {90}
+PFP: 0		count: 8416
+
+Items: {94}
+PFP: 0		count: 8216
+
+Items: {36, 90}
+PFP: 0		count: 8200
+
+Items: {36, 94}
+PFP: 0		count: 8192
+
+Items: {90, 94}
+PFP: 0		count: 8216
+
+Items: {36, 90, 94}
+PFP: 0		count: 8192
+

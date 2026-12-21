@@ -1,0 +1,95 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 8 14 6 1 )
+execution time: 129 s
+minSup: 2400
+maxPer: 6
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {171}
+PFP: 0.999		count: 4966
+
+Items: {181}
+PFP: 0.995		count: 4934
+
+Items: {185}
+PFP: 0.995		count: 4934
+
+Items: {4429}
+PFP: 0.985		count: 4919
+
+Items: {4433}
+PFP: 0.95		count: 4875
+
+Items: {4435}
+PFP: 0.937		count: 4880
+
+Items: {4439}
+PFP: 1		count: 4984
+
+Items: {7063}
+PFP: 0.994		count: 4930
+
+Items: {171, 181}
+PFP: 0.983		count: 4906
+
+Items: {171, 185}
+PFP: 0.983		count: 4906
+
+Items: {171, 4429}
+PFP: 0.941		count: 4885
+
+Items: {171, 4439}
+PFP: 0.997		count: 4950
+
+Items: {171, 7063}
+PFP: 0.971		count: 4896
+
+Items: {181, 185}
+PFP: 0.995		count: 4934
+
+Items: {181, 4439}
+PFP: 0.99		count: 4918
+
+Items: {181, 7063}
+PFP: 0.921		count: 4864
+
+Items: {185, 4439}
+PFP: 0.99		count: 4918
+
+Items: {185, 7063}
+PFP: 0.921		count: 4864
+
+Items: {4429, 4439}
+PFP: 0.97		count: 4903
+
+Items: {4433, 4439}
+PFP: 0.922		count: 4863
+
+Items: {4435, 4439}
+PFP: 0.907		count: 4869
+
+Items: {4439, 7063}
+PFP: 0.987		count: 4915
+
+Items: {171, 181, 185}
+PFP: 0.983		count: 4906
+
+Items: {171, 181, 4439}
+PFP: 0.966		count: 4890
+
+Items: {171, 185, 4439}
+PFP: 0.966		count: 4890
+
+Items: {171, 4439, 7063}
+PFP: 0.948		count: 4881
+
+Items: {181, 185, 4439}
+PFP: 0.99		count: 4918
+
+Items: {181, 185, 7063}
+PFP: 0.921		count: 4864
+
+Items: {171, 181, 185, 4439}
+PFP: 0.966		count: 4890
+

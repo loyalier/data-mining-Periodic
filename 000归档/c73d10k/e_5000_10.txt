@@ -1,0 +1,52 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 4 6 4 1 )
+execution time: 0 s
+minSup: 5000
+maxPer: 10
+----------------------------------------------------------
+
+Items: {21}
+PFP: 0		count: 10000
+
+Items: {157}
+PFP: 0		count: 10000
+
+Items: {639}
+PFP: 0		count: 9999
+
+Items: {785}
+PFP: 0		count: 9946
+
+Items: {21, 157}
+PFP: 0		count: 10000
+
+Items: {21, 639}
+PFP: 0		count: 9999
+
+Items: {21, 785}
+PFP: 0		count: 9946
+
+Items: {157, 639}
+PFP: 0		count: 9999
+
+Items: {157, 785}
+PFP: 0		count: 9946
+
+Items: {639, 785}
+PFP: 0		count: 9945
+
+Items: {21, 157, 639}
+PFP: 0		count: 9999
+
+Items: {21, 157, 785}
+PFP: 0		count: 9946
+
+Items: {21, 639, 785}
+PFP: 0		count: 9945
+
+Items: {157, 639, 785}
+PFP: 0		count: 9945
+
+Items: {21, 157, 639, 785}
+PFP: 0		count: 9945
+

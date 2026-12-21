@@ -1,0 +1,29 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 3 3 1 )
+execution time: 11 s
+minSup: 1500
+maxPer: 5
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {40}
+PFP: 0.993		count: 3170
+
+Items: {52}
+PFP: 1		count: 3185
+
+Items: {58}
+PFP: 1		count: 3195
+
+Items: {40, 52}
+PFP: 0.993		count: 3159
+
+Items: {40, 58}
+PFP: 0.993		count: 3169
+
+Items: {52, 58}
+PFP: 1		count: 3184
+
+Items: {40, 52, 58}
+PFP: 0.993		count: 3158
+

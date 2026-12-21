@@ -1,0 +1,8 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 0 )
+execution time: 8 s
+minSup: 2500
+maxPer: 4
+chernoff check: yes
+----------------------------------------------------------
+
