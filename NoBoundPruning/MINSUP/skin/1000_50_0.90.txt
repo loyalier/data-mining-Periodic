@@ -1,0 +1,155 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 11 21 12 3 )
+execution time: 518 s
+memory used: 0MB
+minSup: 1000
+maxPer: 50
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {1}
+PFP: 1.95e-185		count: 4409
+
+Items: {2}
+PFP: 0.501		count: 5834
+
+Items: {3}
+PFP: 0		count: 4722
+
+Items: {4}
+PFP: 0		count: 3532
+
+Items: {5}
+PFP: 0.986		count: 6195
+
+Items: {6}
+PFP: 1.25e-116		count: 5470
+
+Items: {7}
+PFP: 0		count: 3676
+
+Items: {8}
+PFP: 0		count: 7375
+
+Items: {9}
+PFP: 1.98e-251		count: 3543
+
+Items: {10}
+PFP: 0		count: 3179
+
+Items: {11}
+PFP: 0		count: 11821
+
+Items: {1, 4}
+PFP: 0		count: 3250
+
+Items: {1, 7}
+PFP: 0		count: 2709
+
+Items: {1, 11}
+PFP: 0		count: 3502
+
+Items: {2, 5}
+PFP: 4.15e-113		count: 4712
+
+Items: {2, 8}
+PFP: 0		count: 2733
+
+Items: {2, 9}
+PFP: 0		count: 2206
+
+Items: {2, 10}
+PFP: 0		count: 2046
+
+Items: {2, 11}
+PFP: 0		count: 3788
+
+Items: {3, 6}
+PFP: 0		count: 4136
+
+Items: {3, 8}
+PFP: 0		count: 3872
+
+Items: {3, 11}
+PFP: 0		count: 4496
+
+Items: {4, 7}
+PFP: 0		count: 2709
+
+Items: {4, 11}
+PFP: 0		count: 3406
+
+Items: {5, 8}
+PFP: 0		count: 3558
+
+Items: {5, 10}
+PFP: 0		count: 2110
+
+Items: {5, 11}
+PFP: 0		count: 4085
+
+Items: {6, 8}
+PFP: 0		count: 3529
+
+Items: {6, 11}
+PFP: 0		count: 4527
+
+Items: {7, 11}
+PFP: 0		count: 3676
+
+Items: {8, 11}
+PFP: 0		count: 6663
+
+Items: {9, 10}
+PFP: 0		count: 2467
+
+Items: {1, 4, 7}
+PFP: 0		count: 2575
+
+Items: {1, 4, 11}
+PFP: 0		count: 3124
+
+Items: {1, 7, 11}
+PFP: 0		count: 2709
+
+Items: {2, 5, 8}
+PFP: 0		count: 2610
+
+Items: {2, 5, 11}
+PFP: 0		count: 3383
+
+Items: {2, 8, 11}
+PFP: 0		count: 2650
+
+Items: {3, 6, 8}
+PFP: 0		count: 3459
+
+Items: {3, 6, 11}
+PFP: 0		count: 3910
+
+Items: {3, 8, 11}
+PFP: 0		count: 3872
+
+Items: {4, 7, 11}
+PFP: 0		count: 2709
+
+Items: {5, 8, 11}
+PFP: 0		count: 2972
+
+Items: {6, 8, 11}
+PFP: 0		count: 3529
+
+Items: {1, 4, 7, 11}
+PFP: 0		count: 2575
+
+Items: {2, 5, 8, 11}
+PFP: 0		count: 2527
+
+Items: {3, 6, 8, 11}
+PFP: 0		count: 3459
+
+==========================================================
+
+Items: {5}
+PFP: 0.986		count: 6195
+

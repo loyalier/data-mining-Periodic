@@ -1,0 +1,683 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 10 37 63 55 24 4 )
+execution time: 1144 s
+memory used: 0MB
+minSup: 4000
+maxPer: 5
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {12}
+PFP: 1		count: 9978
+
+Items: {16}
+PFP: 9.84e-005		count: 9771
+
+Items: {17}
+PFP: 1		count: 9998
+
+Items: {18}
+PFP: 1		count: 9965
+
+Items: {21}
+PFP: 0.975		count: 9062
+
+Items: {27}
+PFP: 0.841		count: 8688
+
+Items: {29}
+PFP: 0.933		count: 8808
+
+Items: {31}
+PFP: 0.984		count: 9388
+
+Items: {43}
+PFP: 1.44e-023		count: 8608
+
+Items: {66}
+PFP: 8.43e-277		count: 8500
+
+Items: {12, 16}
+PFP: 9.84e-005		count: 9762
+
+Items: {12, 17}
+PFP: 1		count: 9976
+
+Items: {12, 18}
+PFP: 1		count: 9957
+
+Items: {12, 21}
+PFP: 0.975		count: 9041
+
+Items: {12, 27}
+PFP: 0.825		count: 8669
+
+Items: {12, 29}
+PFP: 0.932		count: 8787
+
+Items: {12, 31}
+PFP: 0.984		count: 9369
+
+Items: {12, 43}
+PFP: 1.42e-023		count: 8589
+
+Items: {12, 66}
+PFP: 8.43e-277		count: 8480
+
+Items: {16, 17}
+PFP: 9.84e-005		count: 9769
+
+Items: {16, 18}
+PFP: 9.84e-005		count: 9748
+
+Items: {16, 21}
+PFP: 4.49e-007		count: 8855
+
+Items: {16, 27}
+PFP: 1.25e-007		count: 8499
+
+Items: {16, 29}
+PFP: 3.4e-006		count: 8594
+
+Items: {16, 31}
+PFP: 8.23e-005		count: 9235
+
+Items: {16, 43}
+PFP: 1.99e-028		count: 8424
+
+Items: {16, 66}
+PFP: 1.55e-283		count: 8299
+
+Items: {17, 18}
+PFP: 1		count: 9963
+
+Items: {17, 21}
+PFP: 0.975		count: 9060
+
+Items: {17, 27}
+PFP: 0.841		count: 8686
+
+Items: {17, 29}
+PFP: 0.933		count: 8806
+
+Items: {17, 31}
+PFP: 0.984		count: 9386
+
+Items: {17, 43}
+PFP: 1.44e-023		count: 8606
+
+Items: {17, 66}
+PFP: 8.43e-277		count: 8498
+
+Items: {18, 21}
+PFP: 0.972		count: 9031
+
+Items: {18, 27}
+PFP: 0.824		count: 8658
+
+Items: {18, 29}
+PFP: 0.932		count: 8775
+
+Items: {18, 31}
+PFP: 0.984		count: 9357
+
+Items: {18, 43}
+PFP: 1.42e-023		count: 8579
+
+Items: {18, 66}
+PFP: 8.43e-277		count: 8470
+
+Items: {21, 27}
+PFP: 0.671		count: 8342
+
+Items: {21, 29}
+PFP: 0.0827		count: 8083
+
+Items: {21, 31}
+PFP: 0.324		count: 8548
+
+Items: {27, 31}
+PFP: 0.471		count: 8180
+
+Items: {29, 31}
+PFP: 0.567		count: 8260
+
+Items: {31, 43}
+PFP: 1.35e-024		count: 8103
+
+Items: {31, 66}
+PFP: 7.2e-277		count: 8001
+
+Items: {12, 16, 17}
+PFP: 9.84e-005		count: 9760
+
+Items: {12, 16, 18}
+PFP: 9.84e-005		count: 9741
+
+Items: {12, 16, 21}
+PFP: 4.49e-007		count: 8846
+
+Items: {12, 16, 27}
+PFP: 1.24e-007		count: 8492
+
+Items: {12, 16, 29}
+PFP: 3.4e-006		count: 8585
+
+Items: {12, 16, 31}
+PFP: 8.23e-005		count: 9227
+
+Items: {12, 16, 43}
+PFP: 1.99e-028		count: 8417
+
+Items: {12, 16, 66}
+PFP: 1.55e-283		count: 8291
+
+Items: {12, 17, 18}
+PFP: 1		count: 9955
+
+Items: {12, 17, 21}
+PFP: 0.975		count: 9039
+
+Items: {12, 17, 27}
+PFP: 0.825		count: 8667
+
+Items: {12, 17, 29}
+PFP: 0.932		count: 8785
+
+Items: {12, 17, 31}
+PFP: 0.984		count: 9367
+
+Items: {12, 17, 43}
+PFP: 1.42e-023		count: 8587
+
+Items: {12, 17, 66}
+PFP: 8.43e-277		count: 8478
+
+Items: {12, 18, 21}
+PFP: 0.972		count: 9023
+
+Items: {12, 18, 27}
+PFP: 0.822		count: 8652
+
+Items: {12, 18, 29}
+PFP: 0.932		count: 8767
+
+Items: {12, 18, 31}
+PFP: 0.984		count: 9350
+
+Items: {12, 18, 43}
+PFP: 1.42e-023		count: 8572
+
+Items: {12, 18, 66}
+PFP: 8.43e-277		count: 8462
+
+Items: {12, 21, 27}
+PFP: 0.656		count: 8323
+
+Items: {12, 21, 29}
+PFP: 0.0819		count: 8063
+
+Items: {12, 21, 31}
+PFP: 0.322		count: 8530
+
+Items: {12, 27, 31}
+PFP: 0.342		count: 8164
+
+Items: {12, 29, 31}
+PFP: 0.56		count: 8242
+
+Items: {12, 31, 43}
+PFP: 1.33e-024		count: 8087
+
+Items: {16, 17, 18}
+PFP: 9.84e-005		count: 9746
+
+Items: {16, 17, 21}
+PFP: 4.49e-007		count: 8853
+
+Items: {16, 17, 27}
+PFP: 1.25e-007		count: 8497
+
+Items: {16, 17, 29}
+PFP: 3.4e-006		count: 8592
+
+Items: {16, 17, 31}
+PFP: 8.23e-005		count: 9233
+
+Items: {16, 17, 43}
+PFP: 1.99e-028		count: 8422
+
+Items: {16, 17, 66}
+PFP: 1.55e-283		count: 8297
+
+Items: {16, 18, 21}
+PFP: 4.46e-007		count: 8835
+
+Items: {16, 18, 27}
+PFP: 1.24e-007		count: 8480
+
+Items: {16, 18, 29}
+PFP: 3.29e-006		count: 8572
+
+Items: {16, 18, 31}
+PFP: 8.23e-005		count: 9214
+
+Items: {16, 18, 43}
+PFP: 1.99e-028		count: 8406
+
+Items: {16, 18, 66}
+PFP: 1.55e-283		count: 8280
+
+Items: {16, 21, 27}
+PFP: 4.45e-008		count: 8167
+
+Items: {16, 21, 31}
+PFP: 1.02e-007		count: 8407
+
+Items: {16, 27, 31}
+PFP: 3.4e-008		count: 8053
+
+Items: {16, 29, 31}
+PFP: 1.42e-006		count: 8113
+
+Items: {17, 18, 21}
+PFP: 0.972		count: 9029
+
+Items: {17, 18, 27}
+PFP: 0.824		count: 8656
+
+Items: {17, 18, 29}
+PFP: 0.932		count: 8773
+
+Items: {17, 18, 31}
+PFP: 0.984		count: 9355
+
+Items: {17, 18, 43}
+PFP: 1.42e-023		count: 8577
+
+Items: {17, 18, 66}
+PFP: 8.43e-277		count: 8468
+
+Items: {17, 21, 27}
+PFP: 0.671		count: 8340
+
+Items: {17, 21, 29}
+PFP: 0.0827		count: 8081
+
+Items: {17, 21, 31}
+PFP: 0.324		count: 8546
+
+Items: {17, 27, 31}
+PFP: 0.471		count: 8178
+
+Items: {17, 29, 31}
+PFP: 0.567		count: 8258
+
+Items: {17, 31, 43}
+PFP: 1.35e-024		count: 8101
+
+Items: {17, 31, 66}
+PFP: 7.18e-277		count: 7999
+
+Items: {18, 21, 27}
+PFP: 0.613		count: 8314
+
+Items: {18, 21, 29}
+PFP: 0.074		count: 8054
+
+Items: {18, 21, 31}
+PFP: 0.321		count: 8521
+
+Items: {18, 27, 31}
+PFP: 0.355		count: 8154
+
+Items: {18, 29, 31}
+PFP: 0.554		count: 8231
+
+Items: {18, 31, 43}
+PFP: 1.3e-024		count: 8078
+
+Items: {12, 16, 17, 18}
+PFP: 9.84e-005		count: 9739
+
+Items: {12, 16, 17, 21}
+PFP: 4.49e-007		count: 8844
+
+Items: {12, 16, 17, 27}
+PFP: 1.24e-007		count: 8490
+
+Items: {12, 16, 17, 29}
+PFP: 3.4e-006		count: 8583
+
+Items: {12, 16, 17, 31}
+PFP: 8.23e-005		count: 9225
+
+Items: {12, 16, 17, 43}
+PFP: 1.99e-028		count: 8415
+
+Items: {12, 16, 17, 66}
+PFP: 1.55e-283		count: 8289
+
+Items: {12, 16, 18, 21}
+PFP: 4.46e-007		count: 8828
+
+Items: {12, 16, 18, 27}
+PFP: 1.24e-007		count: 8475
+
+Items: {12, 16, 18, 29}
+PFP: 3.29e-006		count: 8565
+
+Items: {12, 16, 18, 31}
+PFP: 8.23e-005		count: 9208
+
+Items: {12, 16, 18, 43}
+PFP: 1.99e-028		count: 8400
+
+Items: {12, 16, 18, 66}
+PFP: 1.55e-283		count: 8273
+
+Items: {12, 16, 21, 27}
+PFP: 4.27e-008		count: 8160
+
+Items: {12, 16, 21, 31}
+PFP: 1.02e-007		count: 8399
+
+Items: {12, 16, 27, 31}
+PFP: 3.23e-008		count: 8047
+
+Items: {12, 16, 29, 31}
+PFP: 1.4e-006		count: 8105
+
+Items: {12, 17, 18, 21}
+PFP: 0.972		count: 9021
+
+Items: {12, 17, 18, 27}
+PFP: 0.822		count: 8650
+
+Items: {12, 17, 18, 29}
+PFP: 0.932		count: 8765
+
+Items: {12, 17, 18, 31}
+PFP: 0.984		count: 9348
+
+Items: {12, 17, 18, 43}
+PFP: 1.42e-023		count: 8570
+
+Items: {12, 17, 18, 66}
+PFP: 8.43e-277		count: 8460
+
+Items: {12, 17, 21, 27}
+PFP: 0.656		count: 8321
+
+Items: {12, 17, 21, 29}
+PFP: 0.0818		count: 8061
+
+Items: {12, 17, 21, 31}
+PFP: 0.322		count: 8528
+
+Items: {12, 17, 27, 31}
+PFP: 0.342		count: 8162
+
+Items: {12, 17, 29, 31}
+PFP: 0.56		count: 8240
+
+Items: {12, 17, 31, 43}
+PFP: 1.33e-024		count: 8085
+
+Items: {12, 18, 21, 27}
+PFP: 0.61		count: 8308
+
+Items: {12, 18, 21, 29}
+PFP: 0.0735		count: 8046
+
+Items: {12, 18, 21, 31}
+PFP: 0.321		count: 8514
+
+Items: {12, 18, 27, 31}
+PFP: 0.34		count: 8149
+
+Items: {12, 18, 29, 31}
+PFP: 0.547		count: 8224
+
+Items: {12, 18, 31, 43}
+PFP: 1.3e-024		count: 8072
+
+Items: {16, 17, 18, 21}
+PFP: 4.46e-007		count: 8833
+
+Items: {16, 17, 18, 27}
+PFP: 1.24e-007		count: 8478
+
+Items: {16, 17, 18, 29}
+PFP: 3.29e-006		count: 8570
+
+Items: {16, 17, 18, 31}
+PFP: 8.23e-005		count: 9212
+
+Items: {16, 17, 18, 43}
+PFP: 1.99e-028		count: 8404
+
+Items: {16, 17, 18, 66}
+PFP: 1.55e-283		count: 8278
+
+Items: {16, 17, 21, 27}
+PFP: 4.45e-008		count: 8165
+
+Items: {16, 17, 21, 31}
+PFP: 1.02e-007		count: 8405
+
+Items: {16, 17, 27, 31}
+PFP: 3.4e-008		count: 8051
+
+Items: {16, 17, 29, 31}
+PFP: 1.42e-006		count: 8111
+
+Items: {16, 18, 21, 27}
+PFP: 3.98e-008		count: 8150
+
+Items: {16, 18, 21, 31}
+PFP: 1.01e-007		count: 8389
+
+Items: {16, 18, 27, 31}
+PFP: 3.33e-008		count: 8036
+
+Items: {16, 18, 29, 31}
+PFP: 1.36e-006		count: 8093
+
+Items: {17, 18, 21, 27}
+PFP: 0.613		count: 8312
+
+Items: {17, 18, 21, 29}
+PFP: 0.074		count: 8052
+
+Items: {17, 18, 21, 31}
+PFP: 0.321		count: 8519
+
+Items: {17, 18, 27, 31}
+PFP: 0.355		count: 8152
+
+Items: {17, 18, 29, 31}
+PFP: 0.554		count: 8229
+
+Items: {17, 18, 31, 43}
+PFP: 1.3e-024		count: 8076
+
+Items: {12, 16, 17, 18, 21}
+PFP: 4.46e-007		count: 8826
+
+Items: {12, 16, 17, 18, 27}
+PFP: 1.24e-007		count: 8473
+
+Items: {12, 16, 17, 18, 29}
+PFP: 3.29e-006		count: 8563
+
+Items: {12, 16, 17, 18, 31}
+PFP: 8.23e-005		count: 9206
+
+Items: {12, 16, 17, 18, 43}
+PFP: 1.99e-028		count: 8398
+
+Items: {12, 16, 17, 18, 66}
+PFP: 1.55e-283		count: 8271
+
+Items: {12, 16, 17, 21, 27}
+PFP: 4.27e-008		count: 8158
+
+Items: {12, 16, 17, 21, 31}
+PFP: 1.02e-007		count: 8397
+
+Items: {12, 16, 17, 27, 31}
+PFP: 3.23e-008		count: 8045
+
+Items: {12, 16, 17, 29, 31}
+PFP: 1.4e-006		count: 8103
+
+Items: {12, 16, 18, 21, 27}
+PFP: 3.96e-008		count: 8145
+
+Items: {12, 16, 18, 21, 31}
+PFP: 1.01e-007		count: 8383
+
+Items: {12, 16, 18, 27, 31}
+PFP: 3.17e-008		count: 8032
+
+Items: {12, 16, 18, 29, 31}
+PFP: 1.34e-006		count: 8087
+
+Items: {12, 17, 18, 21, 27}
+PFP: 0.61		count: 8306
+
+Items: {12, 17, 18, 21, 29}
+PFP: 0.0734		count: 8044
+
+Items: {12, 17, 18, 21, 31}
+PFP: 0.321		count: 8512
+
+Items: {12, 17, 18, 27, 31}
+PFP: 0.34		count: 8147
+
+Items: {12, 17, 18, 29, 31}
+PFP: 0.547		count: 8222
+
+Items: {12, 17, 18, 31, 43}
+PFP: 1.3e-024		count: 8070
+
+Items: {16, 17, 18, 21, 27}
+PFP: 3.98e-008		count: 8148
+
+Items: {16, 17, 18, 21, 31}
+PFP: 1.01e-007		count: 8387
+
+Items: {16, 17, 18, 27, 31}
+PFP: 3.32e-008		count: 8034
+
+Items: {16, 17, 18, 29, 31}
+PFP: 1.36e-006		count: 8091
+
+Items: {12, 16, 17, 18, 21, 27}
+PFP: 3.96e-008		count: 8143
+
+Items: {12, 16, 17, 18, 21, 31}
+PFP: 1.01e-007		count: 8381
+
+Items: {12, 16, 17, 18, 27, 31}
+PFP: 3.17e-008		count: 8030
+
+Items: {12, 16, 17, 18, 29, 31}
+PFP: 1.34e-006		count: 8085
+
+==========================================================
+
+Items: {12}
+PFP: 1		count: 9978
+
+Items: {17}
+PFP: 1		count: 9998
+
+Items: {18}
+PFP: 1		count: 9965
+
+Items: {21}
+PFP: 0.975		count: 9062
+
+Items: {29}
+PFP: 0.933		count: 8808
+
+Items: {31}
+PFP: 0.984		count: 9388
+
+Items: {12, 17}
+PFP: 1		count: 9976
+
+Items: {12, 18}
+PFP: 1		count: 9957
+
+Items: {12, 21}
+PFP: 0.975		count: 9041
+
+Items: {12, 29}
+PFP: 0.932		count: 8787
+
+Items: {12, 31}
+PFP: 0.984		count: 9369
+
+Items: {17, 18}
+PFP: 1		count: 9963
+
+Items: {17, 21}
+PFP: 0.975		count: 9060
+
+Items: {17, 29}
+PFP: 0.933		count: 8806
+
+Items: {17, 31}
+PFP: 0.984		count: 9386
+
+Items: {18, 21}
+PFP: 0.972		count: 9031
+
+Items: {18, 29}
+PFP: 0.932		count: 8775
+
+Items: {18, 31}
+PFP: 0.984		count: 9357
+
+Items: {12, 17, 18}
+PFP: 1		count: 9955
+
+Items: {12, 17, 21}
+PFP: 0.975		count: 9039
+
+Items: {12, 17, 29}
+PFP: 0.932		count: 8785
+
+Items: {12, 17, 31}
+PFP: 0.984		count: 9367
+
+Items: {12, 18, 21}
+PFP: 0.972		count: 9023
+
+Items: {12, 18, 29}
+PFP: 0.932		count: 8767
+
+Items: {12, 18, 31}
+PFP: 0.984		count: 9350
+
+Items: {17, 18, 21}
+PFP: 0.972		count: 9029
+
+Items: {17, 18, 29}
+PFP: 0.932		count: 8773
+
+Items: {17, 18, 31}
+PFP: 0.984		count: 9355
+
+Items: {12, 17, 18, 21}
+PFP: 0.972		count: 9021
+
+Items: {12, 17, 18, 29}
+PFP: 0.932		count: 8765
+
+Items: {12, 17, 18, 31}
+PFP: 0.984		count: 9348
+

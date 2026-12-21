@@ -1,0 +1,77 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 4 6 4 1 )
+execution time: 87 s
+memory used: 0MB
+minSup: 4700
+maxPer: 5
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {12}
+PFP: 1		count: 9978
+
+Items: {16}
+PFP: 9.84e-005		count: 9771
+
+Items: {17}
+PFP: 1		count: 9998
+
+Items: {18}
+PFP: 1		count: 9965
+
+Items: {12, 16}
+PFP: 9.84e-005		count: 9762
+
+Items: {12, 17}
+PFP: 1		count: 9976
+
+Items: {12, 18}
+PFP: 1		count: 9957
+
+Items: {16, 17}
+PFP: 9.84e-005		count: 9769
+
+Items: {16, 18}
+PFP: 9.84e-005		count: 9748
+
+Items: {17, 18}
+PFP: 1		count: 9963
+
+Items: {12, 16, 17}
+PFP: 9.84e-005		count: 9760
+
+Items: {12, 16, 18}
+PFP: 9.84e-005		count: 9741
+
+Items: {12, 17, 18}
+PFP: 1		count: 9955
+
+Items: {16, 17, 18}
+PFP: 9.84e-005		count: 9746
+
+Items: {12, 16, 17, 18}
+PFP: 9.84e-005		count: 9739
+
+==========================================================
+
+Items: {12}
+PFP: 1		count: 9978
+
+Items: {17}
+PFP: 1		count: 9998
+
+Items: {18}
+PFP: 1		count: 9965
+
+Items: {12, 17}
+PFP: 1		count: 9976
+
+Items: {12, 18}
+PFP: 1		count: 9957
+
+Items: {17, 18}
+PFP: 1		count: 9963
+
+Items: {12, 17, 18}
+PFP: 1		count: 9955
+

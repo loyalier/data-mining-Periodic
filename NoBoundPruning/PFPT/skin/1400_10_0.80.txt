@@ -1,0 +1,110 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 11 14 7 1 )
+execution time: 96 s
+memory used: 0MB
+minSup: 1400
+maxPer: 10
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {1}
+PFP: 0		count: 4409
+
+Items: {2}
+PFP: 5.95e-133		count: 5834
+
+Items: {3}
+PFP: 0		count: 4722
+
+Items: {4}
+PFP: 0		count: 3532
+
+Items: {5}
+PFP: 2.76e-072		count: 6195
+
+Items: {6}
+PFP: 2.71e-268		count: 5470
+
+Items: {7}
+PFP: 0		count: 3676
+
+Items: {8}
+PFP: 0		count: 7375
+
+Items: {9}
+PFP: 0		count: 3543
+
+Items: {10}
+PFP: 0		count: 3179
+
+Items: {11}
+PFP: 0		count: 11821
+
+Items: {1, 4}
+PFP: 0		count: 3250
+
+Items: {1, 11}
+PFP: 0		count: 3502
+
+Items: {2, 5}
+PFP: 0		count: 4712
+
+Items: {2, 11}
+PFP: 0		count: 3788
+
+Items: {3, 6}
+PFP: 0		count: 4136
+
+Items: {3, 8}
+PFP: 0		count: 3872
+
+Items: {3, 11}
+PFP: 0		count: 4496
+
+Items: {4, 11}
+PFP: 0		count: 3406
+
+Items: {5, 8}
+PFP: 0		count: 3558
+
+Items: {5, 11}
+PFP: 0		count: 4085
+
+Items: {6, 8}
+PFP: 0		count: 3529
+
+Items: {6, 11}
+PFP: 0		count: 4527
+
+Items: {7, 11}
+PFP: 0		count: 3676
+
+Items: {8, 11}
+PFP: 0		count: 6663
+
+Items: {1, 4, 11}
+PFP: 0		count: 3124
+
+Items: {2, 5, 11}
+PFP: 0		count: 3383
+
+Items: {3, 6, 8}
+PFP: 0		count: 3459
+
+Items: {3, 6, 11}
+PFP: 0		count: 3910
+
+Items: {3, 8, 11}
+PFP: 0		count: 3872
+
+Items: {5, 8, 11}
+PFP: 0		count: 2972
+
+Items: {6, 8, 11}
+PFP: 0		count: 3529
+
+Items: {3, 6, 8, 11}
+PFP: 0		count: 3459
+
+==========================================================
+

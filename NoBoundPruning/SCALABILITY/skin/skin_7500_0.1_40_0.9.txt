@@ -1,0 +1,143 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 9 18 13 3 )
+execution time: 260 s
+memory used: 0MB
+minSup: 750
+maxPer: 40
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {1}
+PFP: 6.55e-080		count: 3687
+
+Items: {2}
+PFP: 0		count: 1982
+
+Items: {3}
+PFP: 0		count: 1831
+
+Items: {4}
+PFP: 4.64e-139		count: 1813
+
+Items: {5}
+PFP: 2.08e-152		count: 3553
+
+Items: {6}
+PFP: 0		count: 2134
+
+Items: {8}
+PFP: 5.34e-071		count: 3896
+
+Items: {9}
+PFP: 4.92e-090		count: 3604
+
+Items: {10}
+PFP: 1		count: 7500
+
+Items: {1, 4}
+PFP: 4.64e-139		count: 1813
+
+Items: {1, 5}
+PFP: 3.01e-264		count: 1874
+
+Items: {1, 8}
+PFP: 2.19e-081		count: 3686
+
+Items: {1, 10}
+PFP: 6.55e-080		count: 3687
+
+Items: {2, 5}
+PFP: 0		count: 1679
+
+Items: {2, 9}
+PFP: 0		count: 1772
+
+Items: {2, 10}
+PFP: 0		count: 1982
+
+Items: {3, 6}
+PFP: 0		count: 1831
+
+Items: {3, 9}
+PFP: 0		count: 1831
+
+Items: {3, 10}
+PFP: 0		count: 1831
+
+Items: {4, 8}
+PFP: 4.64e-139		count: 1813
+
+Items: {4, 10}
+PFP: 4.64e-139		count: 1813
+
+Items: {5, 8}
+PFP: 1.22e-242		count: 2083
+
+Items: {5, 10}
+PFP: 2.08e-152		count: 3553
+
+Items: {6, 9}
+PFP: 0		count: 2134
+
+Items: {6, 10}
+PFP: 0		count: 2134
+
+Items: {8, 10}
+PFP: 5.34e-071		count: 3896
+
+Items: {9, 10}
+PFP: 4.92e-090		count: 3604
+
+Items: {1, 4, 8}
+PFP: 4.64e-139		count: 1813
+
+Items: {1, 4, 10}
+PFP: 4.64e-139		count: 1813
+
+Items: {1, 5, 8}
+PFP: 3.37e-266		count: 1873
+
+Items: {1, 5, 10}
+PFP: 3.01e-264		count: 1874
+
+Items: {1, 8, 10}
+PFP: 2.19e-081		count: 3686
+
+Items: {2, 5, 10}
+PFP: 0		count: 1679
+
+Items: {2, 9, 10}
+PFP: 0		count: 1772
+
+Items: {3, 6, 9}
+PFP: 0		count: 1831
+
+Items: {3, 6, 10}
+PFP: 0		count: 1831
+
+Items: {3, 9, 10}
+PFP: 0		count: 1831
+
+Items: {4, 8, 10}
+PFP: 4.64e-139		count: 1813
+
+Items: {5, 8, 10}
+PFP: 1.22e-242		count: 2083
+
+Items: {6, 9, 10}
+PFP: 0		count: 2134
+
+Items: {1, 4, 8, 10}
+PFP: 4.64e-139		count: 1813
+
+Items: {1, 5, 8, 10}
+PFP: 3.37e-266		count: 1873
+
+Items: {3, 6, 9, 10}
+PFP: 0		count: 1831
+
+==========================================================
+
+Items: {10}
+PFP: 1		count: 7500
+

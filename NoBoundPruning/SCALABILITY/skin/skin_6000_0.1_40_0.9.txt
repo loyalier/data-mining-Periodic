@@ -1,0 +1,131 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 9 16 11 3 )
+execution time: 168 s
+memory used: 0MB
+minSup: 600
+maxPer: 40
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {1}
+PFP: 1.39e-069		count: 2914
+
+Items: {2}
+PFP: 2.65e-296		count: 1255
+
+Items: {3}
+PFP: 0		count: 1831
+
+Items: {4}
+PFP: 4.66e-085		count: 1405
+
+Items: {5}
+PFP: 2.53e-152		count: 2547
+
+Items: {6}
+PFP: 6.98e-236		count: 2048
+
+Items: {8}
+PFP: 2.06e-069		count: 2980
+
+Items: {9}
+PFP: 3.81e-052		count: 3020
+
+Items: {10}
+PFP: 1		count: 6000
+
+Items: {1, 4}
+PFP: 4.66e-085		count: 1405
+
+Items: {1, 5}
+PFP: 4.43e-211		count: 1509
+
+Items: {1, 8}
+PFP: 4.65e-071		count: 2913
+
+Items: {1, 10}
+PFP: 1.39e-069		count: 2914
+
+Items: {2, 10}
+PFP: 2.65e-296		count: 1255
+
+Items: {3, 6}
+PFP: 0		count: 1831
+
+Items: {3, 9}
+PFP: 0		count: 1831
+
+Items: {3, 10}
+PFP: 0		count: 1831
+
+Items: {4, 8}
+PFP: 4.66e-085		count: 1405
+
+Items: {4, 10}
+PFP: 4.66e-085		count: 1405
+
+Items: {5, 8}
+PFP: 2.14e-210		count: 1575
+
+Items: {5, 10}
+PFP: 2.53e-152		count: 2547
+
+Items: {6, 9}
+PFP: 6.98e-236		count: 2048
+
+Items: {6, 10}
+PFP: 6.98e-236		count: 2048
+
+Items: {8, 10}
+PFP: 2.06e-069		count: 2980
+
+Items: {9, 10}
+PFP: 3.81e-052		count: 3020
+
+Items: {1, 4, 8}
+PFP: 4.66e-085		count: 1405
+
+Items: {1, 4, 10}
+PFP: 4.66e-085		count: 1405
+
+Items: {1, 5, 8}
+PFP: 4.95e-213		count: 1508
+
+Items: {1, 5, 10}
+PFP: 4.43e-211		count: 1509
+
+Items: {1, 8, 10}
+PFP: 4.65e-071		count: 2913
+
+Items: {3, 6, 9}
+PFP: 0		count: 1831
+
+Items: {3, 6, 10}
+PFP: 0		count: 1831
+
+Items: {3, 9, 10}
+PFP: 0		count: 1831
+
+Items: {4, 8, 10}
+PFP: 4.66e-085		count: 1405
+
+Items: {5, 8, 10}
+PFP: 2.14e-210		count: 1575
+
+Items: {6, 9, 10}
+PFP: 6.98e-236		count: 2048
+
+Items: {1, 4, 8, 10}
+PFP: 4.66e-085		count: 1405
+
+Items: {1, 5, 8, 10}
+PFP: 4.95e-213		count: 1508
+
+Items: {3, 6, 9, 10}
+PFP: 0		count: 1831
+
+==========================================================
+
+Items: {10}
+PFP: 1		count: 6000
+

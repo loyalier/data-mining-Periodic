@@ -1,0 +1,33 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 8 )
+execution time: 35 s
+memory used: 5.00781MB
+minSup: 100
+maxPer: 250
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {10295}
+PFP: 1		count: 304
+
+Items: {10307}
+PFP: 1		count: 360
+
+Items: {10311}
+PFP: 1		count: 424
+
+Items: {10315}
+PFP: 0.999		count: 265
+
+Items: {12487}
+PFP: 1		count: 268
+
+Items: {12663}
+PFP: 0.975		count: 207
+
+Items: {12695}
+PFP: 0.987		count: 235
+
+Items: {12895}
+PFP: 1		count: 579
+

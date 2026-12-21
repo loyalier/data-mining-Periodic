@@ -1,0 +1,9 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 0 )
+execution time: 30 s
+memory used: 5.41406MB
+minSup: 200
+maxPer: 100
+chernoff check: yes
+----------------------------------------------------------
+

@@ -1,0 +1,101 @@
+-------------------------PFPM STATS-------------------------
+distribution: ( 7 12 8 2 )
+execution time: 37 s
+memory used: 0MB
+minSup: 300
+maxPer: 40
+chernoff check: yes
+----------------------------------------------------------
+
+Items: {1}
+PFP: 1.24e-059		count: 1214
+
+Items: {3}
+PFP: 5.21e-011		count: 1606
+
+Items: {5}
+PFP: 8.58e-140		count: 713
+
+Items: {6}
+PFP: 0.00244		count: 1721
+
+Items: {8}
+PFP: 1.24e-059		count: 1239
+
+Items: {9}
+PFP: 0.00533		count: 1761
+
+Items: {10}
+PFP: 1		count: 3000
+
+Items: {1, 5}
+PFP: 9.57e-157		count: 648
+
+Items: {1, 8}
+PFP: 1.24e-059		count: 1214
+
+Items: {1, 10}
+PFP: 1.24e-059		count: 1214
+
+Items: {3, 6}
+PFP: 5.21e-011		count: 1606
+
+Items: {3, 9}
+PFP: 5.21e-011		count: 1606
+
+Items: {3, 10}
+PFP: 5.21e-011		count: 1606
+
+Items: {5, 8}
+PFP: 9.76e-157		count: 673
+
+Items: {5, 10}
+PFP: 8.58e-140		count: 713
+
+Items: {6, 9}
+PFP: 0.00244		count: 1721
+
+Items: {6, 10}
+PFP: 0.00244		count: 1721
+
+Items: {8, 10}
+PFP: 1.24e-059		count: 1239
+
+Items: {9, 10}
+PFP: 0.00533		count: 1761
+
+Items: {1, 5, 8}
+PFP: 9.57e-157		count: 648
+
+Items: {1, 5, 10}
+PFP: 9.57e-157		count: 648
+
+Items: {1, 8, 10}
+PFP: 1.24e-059		count: 1214
+
+Items: {3, 6, 9}
+PFP: 5.21e-011		count: 1606
+
+Items: {3, 6, 10}
+PFP: 5.21e-011		count: 1606
+
+Items: {3, 9, 10}
+PFP: 5.21e-011		count: 1606
+
+Items: {5, 8, 10}
+PFP: 9.76e-157		count: 673
+
+Items: {6, 9, 10}
+PFP: 0.00244		count: 1721
+
+Items: {1, 5, 8, 10}
+PFP: 9.57e-157		count: 648
+
+Items: {3, 6, 9, 10}
+PFP: 5.21e-011		count: 1606
+
+==========================================================
+
+Items: {10}
+PFP: 1		count: 3000
+
